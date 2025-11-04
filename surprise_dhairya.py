@@ -1,8 +1,7 @@
 import streamlit as st
 import random
 import time
-from streamlit_lottie import st_lottie
-import requests
+
 
 
 # Page setup
